@@ -245,7 +245,7 @@ jobs:
       run: python .ci/cue.py -T 5M test-results
 
   rtems-builder:
-    uses: thelunatic/rtems-builder/.github/workflows/rtems-common.yml@main
+    uses: thelunatic/rtems-builder/.github/workflows/rtems-common.yml@devel
     with:
       targets: |
         [
